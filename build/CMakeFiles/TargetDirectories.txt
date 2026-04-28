@@ -1,0 +1,5 @@
+/mnt/c/Users/kiran/Music/MiniDB/build/CMakeFiles/minidb_server.dir
+/mnt/c/Users/kiran/Music/MiniDB/build/CMakeFiles/minidb_client.dir
+/mnt/c/Users/kiran/Music/MiniDB/build/CMakeFiles/minidb_test.dir
+/mnt/c/Users/kiran/Music/MiniDB/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/kiran/Music/MiniDB/build/CMakeFiles/rebuild_cache.dir
